@@ -10,3 +10,6 @@ Here are some useful features of having a notebook on top of a github page:
 **Notebook will have the following information related to the developer.**
 1. Your name, profile picture, email address and mobile number.
 2. It needs a short video where you explain what the project is about and what are the use cases of the same.
+
+**Notebook to help creating new projects:
+The project ideas will be documented here. Tools will be provided for listing out the new project ideas. 
