@@ -1,6 +1,8 @@
 ### Purpose:
 
-Notebook is a place where you showcase your work and your design. It's a static page where you display your details and the projects you have worked on. If you are a person who works on hundreds of your projects and want to showcase your work, then this page will try to help you in doing so. It will keep track of the languages that you are learning and the projects you are doing. So it's a notebook for your development.
+Notebook is a place where you showcase your work and your design. It is a place for innovation. Using notebook you can keep track of the projects that you have created and 
+
+It's a static page where you display your details and the projects you have worked on. If you are a person who works on hundreds of your projects and want to showcase your work, then this page will try to help you in doing so. It will keep track of the languages that you are learning and the projects you are doing. So it's a notebook for your development.
 
 Here are some useful features of having a notebook on top of a GitHub page:
 1. Users will be able to sort the projects they have created based on complexity, size, and other filters.
